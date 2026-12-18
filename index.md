@@ -77,10 +77,10 @@ I also work directly with <a href="https://scholar.google.com/citations?hl=en&us
 </div><br>
 
 ## Publications
-<img src="./assets/img/publications/robustness_after_specialization.png" alt="Robustness After Specialization overview" style="width:100%; height:auto; margin:0 0 8px 0; opacity:0.90;">
+<img src="./assets/img/publications/robustness_after_specialization.jpg" alt="Robustness After Specialization overview" style="width:100%; height:auto; margin:0 0 8px 0; opacity:0.90;">
 <strong><a href="https://openreview.net/forum?id=x0shkkfUKm" target="_blank">Robustness After Specialization: Installing Adversarial Robustness in Speech Foundation Model Descendants</a></strong><br>
 <div style="margin:0; line-height:1.35;"><strong>Aref Mousavi</strong>, Raoof Zare Moayedi, Amirparsa Safari, Kiarash Kiani Feriz, Shahab Sherafat, Mohammad Sabokrou, Mohammad Hossein Rohban.</div>
-<div style="font-size:1.10em; font-weight:700; color:#ffffff; margin:6px 0 2px 0; line-height:1.15;"><em>Accepted at ICLR 2027</em></div>
+<div style="font-size:1.10em; font-weight:700; color:#ffffff; margin:6px 0 2px 0; line-height:1.15;"><em>ICLR 2027</em></div>
 <a href="https://openreview.net/forum?id=x0shkkfUKm" target="_blank">[OpenReview]</a>
 <br><br>
 
