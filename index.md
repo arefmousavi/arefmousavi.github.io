@@ -79,14 +79,14 @@ I also work directly with <a href="https://scholar.google.com/citations?hl=en&us
 ## Publications
 <img src="./assets/img/publications/robustness_after_specialization.jpg" alt="Robustness After Specialization overview" style="width:100%; height:auto; margin:0 0 8px 0; opacity:0.90;">
 <strong><a href="https://openreview.net/forum?id=x0shkkfUKm" target="_blank">Robustness After Specialization: Installing Adversarial Robustness in Speech Foundation Model Descendants</a></strong><br>
-<div style="margin:0; line-height:1.35;"><strong>Aref Mousavi</strong>, Raoof Zare Moayedi, Amirparsa Safari, Kiarash Kiani Feriz, Shahab Sherafat, Mohammad Sabokrou, Mohammad Hossein Rohban.</div>
+<div style="margin:-2px 0 0 0; line-height:1.35;"><strong>Aref Mousavi</strong>, Raoof Zare Moayedi, Amirparsa Safari, Kiarash Kiani Feriz, Shahab Sherafat, Mohammad Sabokrou, Mohammad Hossein Rohban.</div>
 <div style="font-size:1.10em; font-weight:700; color:#ffffff; margin:6px 0 2px 0; line-height:1.15;"><em>ICLR 2027</em></div>
 <a href="https://openreview.net/forum?id=x0shkkfUKm" target="_blank">[OpenReview]</a>
 <br><br>
 
 <img src="./assets/img/publications/transferbreaker_overview.jpg" alt="TransferBreaker overview" style="width:100%; height:auto; margin:0 0 8px 0; opacity:0.90;">
 <strong><a href="https://arxiv.org/abs/2610.09109" target="_blank">Breaking Adversarial Transferability in Fine-Tuned Speech Recognition</a></strong><br>
-<div style="margin:0; line-height:1.35;">Mojtaba Nafez*, <strong>Aref Mousavi*</strong>, Mohammad Ebrahim Mahdavi, Mobina Poulaei, Kiarash Kiani Feriz, Mohammad Hossein Rohban.</div>
+<div style="margin:-2px 0 0 0; line-height:1.35;">Mojtaba Nafez*, <strong>Aref Mousavi*</strong>, Mohammad Ebrahim Mahdavi, Mobina Poulaei, Kiarash Kiani Feriz, Mohammad Hossein Rohban.</div>
 <div style="font-size:1.10em; font-weight:700; color:#ffffff; margin:6px 0 2px 0; line-height:1.15;"><em>NeurIPS 2026</em> <span style="font-size:0.88em; font-weight:400; color:#999999;">(* equal contribution)</span></div>
 <a href="https://openreview.net/forum?id=Hk5S6s2xN9" target="_blank">[OpenReview]</a>
 <a href="https://arxiv.org/abs/2610.09109" target="_blank">[arXiv]</a>
@@ -95,7 +95,7 @@ I also work directly with <a href="https://scholar.google.com/citations?hl=en&us
 
 <img src="./assets/img/publications/ghostword.jpg" alt="GhostWord overview" style="width:100%; height:auto; margin:0 0 8px 0; opacity:0.90;">
 <strong><a href="https://arxiv.org/abs/2609.04260" target="_blank">GhostWord: A Fine-Grained Backdoor Attack on Automatic Speech Recognition</a></strong><br>
-<div style="margin:0; line-height:1.35;">Mojtaba Nafez, Mobina Poulaei, Kiarash Kiani Feriz, <strong>Aref Mousavi</strong>, Mohammad Ebrahim Mahdavi, Mohammad Hossein Rohban.</div>
+<div style="margin:-2px 0 0 0; line-height:1.35;">Mojtaba Nafez, Mobina Poulaei, Kiarash Kiani Feriz, <strong>Aref Mousavi</strong>, Mohammad Ebrahim Mahdavi, Mohammad Hossein Rohban.</div>
 <div style="font-size:1.10em; font-weight:700; color:#ffffff; margin:6px 0 2px 0; line-height:1.15;"><em>TMLR, 2026</em></div>
 <a href="https://openreview.net/forum?id=vngoPfQCJf" target="_blank">[OpenReview]</a>
 <a href="https://arxiv.org/abs/2609.04260" target="_blank">[arXiv]</a>
@@ -104,13 +104,13 @@ I also work directly with <a href="https://scholar.google.com/citations?hl=en&us
 
 <img src="./assets/img/publications/hierarchical_overview.jpg" alt="Hierarchical Stabilization overview" style="width:100%; height:auto; margin:0 0 8px 0; opacity:0.90;">
 <strong><a href="https://arxiv.org/abs/2610.05310" target="_blank">Transferable Adversarial Robustness for Speech Foundation Models via Hierarchical Stabilization</a></strong><br>
-<div style="margin:0; line-height:1.35;"><strong>Aref Mousavi</strong>, Shahab Sherafat, Kiarash Kiani Feriz, Amirparsa Safari, Raoof Zare Moayedi, Mohammad Hossein Rohban, Mohammad Sabokrou.</div>
+<div style="margin:-2px 0 0 0; line-height:1.35;"><strong>Aref Mousavi</strong>, Shahab Sherafat, Kiarash Kiani Feriz, Amirparsa Safari, Raoof Zare Moayedi, Mohammad Hossein Rohban, Mohammad Sabokrou.</div>
 <div style="font-size:1.10em; font-weight:700; color:#ffffff; margin:6px 0 2px 0; line-height:1.15;"><em>Submitted to ICASSP 2027</em></div>
 <a href="https://arxiv.org/abs/2610.05310" target="_blank">[arXiv]</a>
 <a href="https://github.com/arefmousavi/hierarchical-robust-sfm" target="_blank">[Code]</a>
-<br>
 
-## Teaching Experience
+<br>
+<h2 id="teaching-experience">Teaching Experience</h2>
 
 <div style="display:flex; align-items:flex-start;">
   <img src="./assets/img/SUT.png" alt="" style="width:50px; height:50px; margin-right:10px;">
