@@ -110,7 +110,8 @@ I also work directly with <a href="https://scholar.google.com/citations?hl=en&us
 <a href="https://github.com/arefmousavi/hierarchical-robust-sfm" target="_blank">[Code]</a>
 
 
-<br><h2 id="teaching-experience">Teaching Experience</h2>
+<br>
+<h2 id="teaching-experience">Teaching Experience</h2>
 
 <div style="display:flex; align-items:flex-start;">
   <img src="./assets/img/SUT.png" alt="" style="width:50px; height:50px; margin-right:10px;">
