@@ -109,7 +109,7 @@ I also work directly with <a href="https://scholar.google.com/citations?hl=en&us
 <a href="https://arxiv.org/abs/2610.05310" target="_blank">[arXiv]</a>
 <a href="https://github.com/arefmousavi/hierarchical-robust-sfm" target="_blank">[Code]</a>
 
-<br><br>
+<br>
 <h2 id="teaching-experience">Teaching Experience</h2>
 
 <div style="display:flex; align-items:flex-start;">
