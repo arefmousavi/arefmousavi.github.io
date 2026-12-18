@@ -108,9 +108,9 @@ I also work directly with <a href="https://scholar.google.com/citations?hl=en&us
 <div style="font-size:1.10em; font-weight:700; color:#ffffff; margin:6px 0 2px 0; line-height:1.15;"><em>Submitted to ICASSP 2027</em></div>
 <a href="https://arxiv.org/abs/2610.05310" target="_blank">[arXiv]</a>
 <a href="https://github.com/arefmousavi/hierarchical-robust-sfm" target="_blank">[Code]</a>
-
 <br>
-<h2 id="teaching-experience">Teaching Experience</h2>
+
+## Teaching Experience
 
 <div style="display:flex; align-items:flex-start;">
   <img src="./assets/img/SUT.png" alt="" style="width:50px; height:50px; margin-right:10px;">
