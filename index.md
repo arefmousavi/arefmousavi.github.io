@@ -82,6 +82,7 @@ I also work directly with <a href="https://scholar.google.com/citations?hl=en&us
 <div style="margin:-10px 0 0 0; line-height:1.35;"><strong>Aref Mousavi</strong>, Raoof Zare Moayedi, Amirparsa Safari, Kiarash Kiani Feriz, Shahab Sherafat, Mohammad Sabokrou, Mohammad Hossein Rohban.</div>
 <div style="font-size:1.10em; font-weight:700; color:#ffffff; margin:6px 0 2px 0; line-height:1.15;"><em>ICLR 2027</em></div>
 <a href="https://openreview.net/forum?id=x0shkkfUKm" target="_blank">[OpenReview]</a>
+<a href="https://arxiv.org/abs/2612.32518" target="_blank">[arXiv]</a>
 <br><br>
 
 <img src="./assets/img/publications/transferbreaker_overview.jpg" alt="TransferBreaker overview" style="width:100%; height:auto; margin:0 0 8px 0; opacity:0.90;">
