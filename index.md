@@ -86,7 +86,7 @@ I also work directly with <a href="https://scholar.google.com/citations?hl=en&us
 <br><br>
 
 <img src="./assets/img/publications/transferbreaker_overview.jpg" alt="TransferBreaker overview" style="width:100%; height:auto; margin:0 0 8px 0; opacity:0.90;">
-<strong><a href="https://arxiv.org/abs/2610.09109" target="_blank">Breaking Adversarial Transferability in Fine-Tuned Speech Recognition</a></strong><br>
+<strong><a href="https://arxiv.org/abs/2610.09109" target="_blank">TransferBreaker: Breaking Adversarial Transferability in Fine-Tuned Speech Recognition</a></strong><br>
 <div style="margin:-10px 0 0 0; line-height:1.35;">Mojtaba Nafez*, <strong>Aref Mousavi*</strong>, Mohammad Ebrahim Mahdavi, Mobina Poulaei, Kiarash Kiani Feriz, Mohammad Hossein Rohban.</div>
 <div style="font-size:1.10em; font-weight:700; color:#ffffff; margin:6px 0 2px 0; line-height:1.15;"><em>NeurIPS 2026</em> <span style="font-size:0.88em; font-weight:400; color:#999999;">(* equal contribution)</span></div>
 <a href="https://openreview.net/forum?id=Hk5S6s2xN9" target="_blank">[OpenReview]</a>
